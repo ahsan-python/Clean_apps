@@ -42,8 +42,8 @@ def password_validator():
             if not has_special:
                 print("- Must include a special symbol from (#$%&@!?*).")
 def saving_new_password(password):
-    """Saves the validated password securely to the JSON file."""
-    with open(PASSWORD_FILE, 'w') as f:
+    ""Saves the validated password securely to the JSON file.""
+    with open(PASSWORD_FILE, "w") as f:
         json.dump(password, f, indent=4)     
     print("[INFO] Password configuration saved successfully!\n")
 def reset_password():
@@ -65,8 +65,8 @@ def reset_password():
         print("[INFO] Reset cancelled. Returning to login gate.")
         return None
 def signing_page():
-   """Reads the saved password and blocks access until correct password is entered."""
-    with open(PASSWORD_FILE, 'r') as f:
+   ""Reads the saved password and blocks access until correct password is entered.""
+    with open(PASSWORD_FILE, "r") as f:
         saved_password = json.load(f)
         
     print("\n--- APP LOGIN GATE ---")
