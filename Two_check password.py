@@ -10,7 +10,7 @@ def password_validator():
     """Handles new password creation and strength validation."""
     print("\n--- FIRST TIME SETUP ---")
     while True:
-password = input("Create your new password: ")         
+        password = input("Create your new password: ")         
         confirm_password = input("Confirm your new password: ")
         if password != confirm_password:
             print("\n[ERROR] Passwords do not match! Please try again.")
