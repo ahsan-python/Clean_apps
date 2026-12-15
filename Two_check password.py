@@ -52,6 +52,7 @@ def reset_password():
     confirm = input("Are you sure you want to wipe the old password? (yes/no): ").strip().lower()
 
     if confirm == 'yes':
+        is_reset = False
         # Explicitly remove the old password file first
         if os.path.exists(PASSWORD_FILE):
              os.remove(PASSWORD_FILE)
